@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+    <title>Personal Profolio</title>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/Gemini_Generated_Image_8nfsw8nfsw8nfsw8.png" class="logo">
+              <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+              </ul>
+              <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+
+            <div class="header-text">
+                <img src="images/WhatsApp Image 2025-08-27 at 6.14.48 AM.jpeg" class="profile-image">
+                <p>Full Stack Developer</p>
+                <h1>Hi, I'm <span>Aaraf</span> <br> Shaikh From India</h1>
+            </div>
+        </div>
+    </div>
+<!-- ---------------about---------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/Gemini_Generated_Image_1h0r251h0r251h0r.png" >
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I am a passionate Full Stack Developer with a strong interest in building responsive, user-friendly web applications. I have experience working with front-end technologies like HTML, CSS, JavaScript, and modern frameworks, as well as back-end development using server-side logic and databases. I enjoy solving problems, learning new technologies, and turning ideas into real-world applications. My goal is to continuously improve my skills and contribute to meaningful projects that create value for users and businesses.</p>
+               <div class="tab-title">
+                <p class="tab-links active-link" onclick="opentab('skills',this)">Skills</p>
+                <p class="tab-links " onclick="opentab('experience',this)">Experience</p>
+                <p class="tab-links " onclick="opentab('education',this)">Eduction</p>
+               </div>
+               <div class="tab-contents active-tab" id="skills">
+                    <i class="fa-brands fa-html5 html"></i>
+                    <i class="fa-brands fa-css3-alt css"></i>
+                    <i class="fa-brands fa-js js"></i>
+                    <i class="fa-brands fa-react react"></i>
+                    <i class="fa-brands fa-node-js node"></i>
+                    <i class="fa-brands fa-php php"></i>
+                    <i class="fa-brands fa-python python"></i>
+                    <i class="fa-brands fa-git-alt git"></i>
+                    <i class="fa-brands fa-github github"></i>
+               </div>
+
+               <div id="experience" class="tab-contents active-tab">
+                
+                <div class="container">
+                    <h1 class="sub-title">Experience</h1>
+                  <div class="experience-list">
+              
+                    <div class="experience-item">
+                      <i class="fa-solid fa-code"></i>
+                      <div>
+                        <h2>Full Stack Developer</h2>
+                        <span>2024 – Present</span>
+                        <p>
+                          Building responsive web applications using HTML, CSS, JavaScript,
+                          React, Node.js, and PHP. Working on both front-end and back-end
+                          development with clean and maintainable code.
+                        </p>
+                      </div>
+                    </div>
+              
+                    <div class="experience-item">
+                      <i class="fa-solid fa-laptop-code"></i>
+                      <div>
+                        <h2>Frontend Developer</h2>
+                        <span>2023 – 2024</span>
+                        <p>
+                          Developed user-friendly interfaces using HTML, CSS, JavaScript, and
+                          modern UI practices. Focused on responsive design and performance.
+                        </p>
+                      </div>
+                    </div>
+              
+                    <div class="experience-item">
+                      <i class="fa-solid fa-graduation-cap"></i>
+                      <div>
+                        <h2>Student / Intern</h2>
+                        <span>Learning Phase</span>
+                        <p>
+                          Learned core web technologies, problem-solving skills, and project
+                          development through hands-on practice and personal projects.
+                        </p>
+                      </div>
+                    </div>
+              
+                  </div>
+                </div>
+              </div>
+              
+
+              <div id="education" class="tab-contents">
+                <div class="container">
+                  <h1 class="sub-title">Education</h1>
+              
+                  <div class="education-list">
+              
+                    <div class="education-item">
+                      <i class="fa-solid fa-graduation-cap"></i>
+                      <div>
+                        <h2>B.Sc IT</h2>
+                        <span>2021 – 2024</span>
+                        <p>
+                          Bachelor of Science in Information Technology. Learned web development,
+                          programming, database management, and software development concepts.
+                        </p>
+                      </div>
+                    </div>
+              
+                    <div class="education-item">
+                      <i class="fa-solid fa-school"></i>
+                      <div>
+                        <h2>High School</h2>
+                        <span>2019 – 2021</span>
+                        <p>
+                          Completed Higher Secondary Education with a focus on Science and Mathematics.
+                        </p>
+                      </div>
+                    </div>
+              
+                    <div class="education-item">
+                      <i class="fa-solid fa-school"></i>
+                      <div>
+                        <h2>Secondary School</h2>
+                        <span>2017 - 2019</span>
+                        <p>
+                          Completed Secondary School education with excellent grades in core subjects.
+                        </p>
+                      </div>
+                    </div>
+              
+                  </div>
+                </div>
+              </div>
+                </div>
+            </div>
+
+
+            <!-- Services -->
+
+            <div id="services">
+              <div class="container">
+                <h1 class="sub-title">My services</h1>
+                <div class="services-list">
+                  <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium et quam amet culpa rerum, architecto molestiae perferendis esse sint expedita illo modi minus. Sed ut non vitae sapiente debitis placeat!</p>
+                  <a href="#">Learn more</a>
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium et quam amet culpa rerum, architecto molestiae perferendis esse sint expedita illo modi minus. Sed ut non vitae sapiente debitis placeat!</p>
+                  <a href="#">Learn more</a>
+                  </div>
+                  <div>
+                    <i class="fa-brands fa-app-store-ios"></i>
+                    <h2>App Design</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium et quam amet culpa rerum, architecto molestiae perferendis esse sint expedita illo modi minus. Sed ut non vitae sapiente debitis placeat!</p>
+                  <a href="#">Learn more</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Portfolio -->
+       
+            <div id="portfolio">
+             <div class="container">
+               <h1 class="sub-sub-title">My work</h1>
+               <div class="work-list">
+                <div class="work">
+                  <img src="images/work-1.png">
+                  <div class="layer">
+                    <h3>Social Media App</h3>
+                    <p>The app connects you yo the talented people around the world Dowload it from play store.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                  </div>
+                </div>
+                <div class="work">
+                  <img src="images/work-2.png">
+                  <div class="layer">
+                    <h3>Music App</h3>
+                    <p>The app connects you yo the talented people around the world Dowload it from play store.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                  </div>
+                </div>
+                <div class="work">
+                  <img src="images/work-3.png">
+                  <div class="layer">
+                    <h3>Online Shopping App</h3>
+                    <p>The app connects you yo the talented people around the world Dowload it from play store.</p>
+                    <a href="#"><i class="fa-solid fa-link"></i></a>
+                  </div>
+                </div>
+               </div>
+               <a href="#" class="btn">See more</a>
+             </div>
+            </div>
+        
+            <!-- contact form -->
+
+            <div id="contact">
+              <div class="container">
+                <div class="row">
+                  <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fas fa-paper-plane"></i> contact@example.com</p>
+                    <p><i class="fa-solid fa-phone"></i>0123456789</p>
+                    <div class="social-icons">
+                      <a href="https://facebook.com/"><i class="fab fa-facebook"></i></a>
+                      <a href=""><i class="fab fa-twitter-square"></i></a>
+                      <a href=""><i class="fab fa-instagram"></i></a>
+                      <a href=""><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf"  download  class="btn btn2">Dowload CV</a>
+                  </div>
+                  <div class="contact-right">
+                    <form name="submit-to-google-sheet" >
+                      <input type="text" name="Name" placeholder="Your name" required>
+                      <input type="email" name="Email" placeholder="Your Email" required>
+                      <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                      <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="copyright">
+                <p>copyright © Aaraf. made with <i class="fas fa-heart"></i> by CodewithAaraf </p>
+              </div>
+            </div>
+
+      
+          </div>
+        </div>
+    <script>
+
+var tablinks = document.getElementsByClassName('tab-links');
+var tabcontents = document.getElementsByClassName('tab-contents');
+
+function opentab(tabname, element){
+    for (let tablink of tablinks) {
+        tablink.classList.remove('active-link');
+    }
+
+    for (let tabcontent of tabcontents) {
+        tabcontent.classList.remove('active-tab');
+    }
+
+
+    var target = document.getElementById(tabname);
+    if (target) {
+        target.classList.add('active-tab');
+    }
+}
+
+
+    </script>
+
+<script>
+
+  let sidemenus=document.getElementById('sidemenu')
+
+  function openmenu(){
+
+    sidemenus.style.right='0';
+  }
+  function closemenu(){
+
+    sidemenus.style.right='-200px';
+  }
+
+
+
+
+</script>
+
+
+<script>
+	const scriptURL = 'https://script.google.com/macros/s/AKfycbwn8rL_UYkj9l8PTYXJWgFKYrZAkWiH9eTBifuYb8KdbpsdOTSr5ffvZuXUqW_4VxKH/exec'
+	const form = document.forms['submit-to-google-sheet']
+  const msg=document.getElementById('msg')
+
+	form.addEventListener('submit', e => {
+		e.preventDefault()
+		fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+			.then(response => response.json())
+			.then(response => {
+        msg.innerHTML='Message sent successfully'
+        setTimeout(function(){
+          msg.innerHTML=''
+        },5000)
+        form.reset()
+        .catch(error => console.error('Error!', error.message))
+      })
+	})
+</script>
+
+
+</body>
+</html>
+
+
